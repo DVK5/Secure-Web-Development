@@ -1,17 +1,17 @@
-# 📚 Secure Student Management System (SSMS)
+# Secure Student Management System (SSMS)
 
 A modern, secure, and fully-featured web application for managing student records, academic modules, and grades with role-based access control.
 
-## 🎯 Project Overview
+##  Project Overview
 
 The Secure Student Management System is a Flask-based application designed to streamline academic record management with a focus on security, usability, and professional design. The system supports two main user roles:
 
 - **Administrators**: Manage students, modules, grades, and system operations
 - **Students**: View personal information, enrolled modules, and academic performance
 
-## ✨ Key Features
+##  Key Features
 
-### 🔐 Security Features
+###  Security Features
 - **Password Hashing**: PBKDF2:SHA256 encryption for all passwords
 - **Session Management**: Secure session handling with Flask sessions
 - **CSRF Protection**: Cross-Site Request Forgery protection
@@ -19,28 +19,28 @@ The Secure Student Management System is a Flask-based application designed to st
 - **Role-Based Access Control**: Different permissions for admin and student roles
 - **Secure Database**: SQLite with SQLAlchemy ORM
 
-### 👨‍💼 Admin Features
+### Admin Features
 - **Student Management**: View, create, edit, and delete student records
 - **Module Management**: Manage course modules with descriptions and credits
 - **Grade Management**: Assign and track grades for students
 - **Dashboard**: System overview with statistics
 - **Data Validation**: Form validation before database operations
 
-### 👨‍🎓 Student Features
+### Student Features
 - **Dashboard**: Personalized academic overview
 - **Profile Management**: View personal and academic information
 - **Module Enrollment**: View enrolled modules
 - **Grade Tracking**: Check grades and GPA calculation
 - **Academic Statistics**: View enrollment and grade statistics
 
-### 🎨 Frontend Features
+### Frontend Features
 - **Responsive Design**: Works perfectly on desktop, tablet, and mobile
 - **Modern UI/UX**: Beautiful gradient designs and smooth animations
 - **Professional Styling**: CSS variables, animations, and transitions
 - **Interactive Components**: Modals, alerts, forms, and data tables
 - **Real-time Feedback**: Form validation and password strength indicators
 
-## 📋 Tech Stack
+## Tech Stack
 
 ### Backend
 - **Framework**: Flask 3.x
@@ -61,7 +61,7 @@ The Secure Student Management System is a Flask-based application designed to st
 - **Package Manager**: UV (uv run)
 - **Virtual Environment**: Python venv
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 secure-student-management-system/
@@ -124,7 +124,7 @@ secure-student-management-system/
 │           └── grades.html          # Grade tracking
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Python 3.8 or higher
@@ -166,7 +166,7 @@ uv run run.py
 
 The application will start at: **http://127.0.0.1:5000/**
 
-### 🔐 Default Admin Credentials
+###  Default Admin Credentials
 
 After the first run, use these credentials to access the admin panel:
 
@@ -177,9 +177,9 @@ After the first run, use these credentials to access the admin panel:
 | **URL** | http://127.0.0.1:5000/login |
 | **Dashboard** | http://127.0.0.1:5000/admin/dashboard |
 
-**⚠️ Security Note**: Change the default password immediately in production environments.
+**Security Note**: Change the default password immediately in production environments.
 
-## 📖 Usage Guide
+##Usage Guide
 
 ### First Time Setup
 
@@ -215,7 +215,7 @@ Run the initialization script to create sample data:
 python -c "from app import create_app; app = create_app(); app.app_context().push(); from app.database import db; db.create_all()"
 ```
 
-## 🔐 Security Implementation
+##  Security Implementation
 
 ### Authentication
 - User credentials stored with PBKDF2:SHA256 hashing
@@ -235,7 +235,7 @@ python -c "from app import create_app; app = create_app(); app.app_context().pus
 - Secure password requirements
 - XSS prevention through Jinja2 templating
 
-## 🎨 Design System
+##  Design System
 
 ### Colors
 - **Primary Gradient**: `#667eea` to `#764ba2` (Purple/Blue)
@@ -255,13 +255,13 @@ python -c "from app import create_app; app = create_app(); app.app_context().pus
 - **Forms**: Clear labels, focused states, validation messages
 - **Tables**: Striped rows, hover effects, responsive design
 
-## 📱 Responsive Breakpoints
+## Responsive Breakpoints
 
 - **Mobile**: < 480px (single column layouts)
 - **Tablet**: 480px - 768px (two column layouts)
 - **Desktop**: > 768px (full multi-column layouts)
 
-## 🗄️ Database Schema
+##Database Schema
 
 ### Users Table
 ```sql
@@ -318,7 +318,7 @@ CREATE TABLE grades (
 );
 ```
 
-## 🔧 Configuration
+## Configuration
 
 Edit `app/config.py` to customize:
 
@@ -333,7 +333,7 @@ PERMANENT_SESSION_LIFETIME = 3600  # 1 hour
 SECRET_KEY = 'your-secret-key'
 ```
 
-## 📚 API Routes
+## API Routes
 
 ### Authentication
 - `GET /` - Home page
@@ -357,7 +357,7 @@ SECRET_KEY = 'your-secret-key'
 - `GET /student/modules` - Enrolled modules
 - `GET /student/grades` - Student grades
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Database Connection Error
 **Error**: `sqlite3.OperationalError: unable to open database file`
@@ -380,7 +380,7 @@ mkdir instance
 app.run(host='127.0.0.1', port=5001, debug=True)
 ```
 
-## 📝 File Descriptions
+## File Descriptions
 
 ### Core Files
 
@@ -443,7 +443,7 @@ app.run(host='127.0.0.1', port=5001, debug=True)
 | `student/modules.html` | Enrolled modules list |
 | `student/grades.html` | Grade tracking page |
 
-## 🎓 Features in Detail
+##  Features in Detail
 
 ### Dashboard Features
 
@@ -505,7 +505,7 @@ app.run(host='127.0.0.1', port=5001, debug=True)
 - Filter by module or student
 - Grade scale reference
 
-## 📊 Statistics and Analytics
+##  Statistics and Analytics
 
 ### Available Metrics
 - Total students
@@ -516,7 +516,7 @@ app.run(host='127.0.0.1', port=5001, debug=True)
 - Module popularity
 - Academic performance trends
 
-## 🔄 Workflow Examples
+## Workflow Examples
 
 ### Student Registration Workflow
 1. Click "Register" on home/login page
@@ -535,7 +535,7 @@ app.run(host='127.0.0.1', port=5001, debug=True)
 5. Click save
 6. Student can view updated grades
 
-## 🌐 Deployment Considerations
+##  Deployment Considerations
 
 ### Production Checklist
 - [ ] Change `SECRET_KEY` to random value
@@ -556,7 +556,7 @@ SECRET_KEY=your-secret-key-here
 SESSION_TIMEOUT=3600
 ```
 
-## 📞 Support & Maintenance
+##  Support & Maintenance
 
 ### Regular Maintenance Tasks
 - Database backups (daily)
@@ -576,7 +576,7 @@ rm instance/app.db
 pip show flask
 ```
 
-## 📄 License & Credits
+## License & Credits
 
 **Secure Student Management System** - A modern educational management platform.
 
@@ -586,7 +586,7 @@ Built with:
 - Modern CSS & JavaScript
 - Security best practices
 
-## 🤝 Contributing
+## Contributing
 
 To contribute to this project:
 1. Create a feature branch
@@ -594,7 +594,7 @@ To contribute to this project:
 3. Test thoroughly
 4. Submit a pull request
 
-## ⚠️ Important Notes
+##  Important Notes
 
 - This system is designed for educational/institutional use
 - Always backup your database regularly
@@ -603,7 +603,7 @@ To contribute to this project:
 - Keep all dependencies updated
 - Review security settings periodically
 
-## 📞 Contact & Support
+##  Contact & Support
 
 For issues, questions, or suggestions:
 - Check the troubleshooting section
